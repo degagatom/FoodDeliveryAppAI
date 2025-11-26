@@ -1,0 +1,590 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Palace",
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "deliveryTime": "25-35 min",
+    "deliveryFee": 2.99,
+    "image": "🍕",
+    "description": "Authentic Italian pizza made with fresh ingredients and traditional recipes passed down through generations.",
+    "menu": {
+      "Pizza": [
+        {
+          "id": 1,
+          "name": "Margherita Pizza",
+          "description": "Fresh mozzarella, tomato sauce, basil, and extra virgin olive oil",
+          "price": 12.99
+        },
+        {
+          "id": 2,
+          "name": "Pepperoni Pizza",
+          "description": "Spicy pepperoni, mozzarella cheese, and our signature tomato sauce",
+          "price": 14.99
+        },
+        {
+          "id": 3,
+          "name": "Quattro Stagioni",
+          "description": "Artichokes, mushrooms, ham, olives, and mozzarella on tomato base",
+          "price": 16.99
+        },
+        {
+          "id": 4,
+          "name": "Prosciutto e Funghi",
+          "description": "Thin-sliced prosciutto, wild mushrooms, and fresh mozzarella",
+          "price": 17.99
+        }
+      ],
+      "Appetizers": [
+        {
+          "id": 5,
+          "name": "Garlic Bread",
+          "description": "Fresh Italian bread with garlic butter and herbs",
+          "price": 6.99
+        },
+        {
+          "id": 6,
+          "name": "Caesar Salad",
+          "description": "Romaine lettuce, parmesan cheese, croutons, and Caesar dressing",
+          "price": 8.99
+        },
+        {
+          "id": 7,
+          "name": "Bruschetta",
+          "description": "Toasted bread with fresh tomatoes, basil, and balsamic glaze",
+          "price": 7.99
+        }
+      ],
+      "Desserts": [
+        {
+          "id": 8,
+          "name": "Tiramisu",
+          "description": "Classic Italian dessert with coffee-soaked ladyfingers",
+          "price": 6.99
+        },
+        {
+          "id": 9,
+          "name": "Gelato",
+          "description": "Authentic Italian ice cream in various flavors",
+          "price": 4.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Burger Barn",
+    "cuisine": "American",
+    "rating": 4.3,
+    "deliveryTime": "20-30 min",
+    "deliveryFee": 1.99,
+    "image": "🍔",
+    "description": "Juicy burgers made with premium beef and fresh ingredients, served with crispy golden fries.",
+    "menu": {
+      "Burgers": [
+        {
+          "id": 10,
+          "name": "Classic Burger",
+          "description": "Beef patty, lettuce, tomato, onion, and our special sauce",
+          "price": 9.99
+        },
+        {
+          "id": 11,
+          "name": "Cheeseburger",
+          "description": "Beef patty with melted cheese, lettuce, tomato, and pickles",
+          "price": 10.99
+        },
+        {
+          "id": 12,
+          "name": "Bacon Burger",
+          "description": "Beef patty, crispy bacon, cheese, lettuce, and BBQ sauce",
+          "price": 12.99
+        },
+        {
+          "id": 13,
+          "name": "Mushroom Swiss Burger",
+          "description": "Beef patty with sautéed mushrooms and Swiss cheese",
+          "price": 11.99
+        }
+      ],
+      "Sides": [
+        {
+          "id": 14,
+          "name": "French Fries",
+          "description": "Crispy golden fries seasoned with sea salt",
+          "price": 4.99
+        },
+        {
+          "id": 15,
+          "name": "Onion Rings",
+          "description": "Crispy battered onion rings with dipping sauce",
+          "price": 5.99
+        },
+        {
+          "id": 16,
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries with cinnamon sugar",
+          "price": 5.99
+        }
+      ],
+      "Beverages": [
+        {
+          "id": 17,
+          "name": "Craft Beer",
+          "description": "Selection of local craft beers",
+          "price": 6.99
+        },
+        {
+          "id": 18,
+          "name": "Milkshake",
+          "description": "Thick and creamy milkshake in vanilla, chocolate, or strawberry",
+          "price": 4.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "Sushi Zen",
+    "cuisine": "Japanese",
+    "rating": 4.7,
+    "deliveryTime": "30-40 min",
+    "deliveryFee": 3.99,
+    "image": "🍣",
+    "description": "Fresh sushi and traditional Japanese dishes made with the finest ingredients and authentic techniques.",
+    "menu": {
+      "Sushi": [
+        {
+          "id": 19,
+          "name": "California Roll",
+          "description": "Crab, avocado, cucumber, and sesame seeds",
+          "price": 8.99
+        },
+        {
+          "id": 20,
+          "name": "Salmon Roll",
+          "description": "Fresh salmon, rice, and seaweed",
+          "price": 9.99
+        },
+        {
+          "id": 21,
+          "name": "Dragon Roll",
+          "description": "Eel, avocado, cucumber, and eel sauce",
+          "price": 11.99
+        },
+        {
+          "id": 22,
+          "name": "Spicy Tuna Roll",
+          "description": "Spicy tuna, cucumber, and spicy mayo",
+          "price": 10.99
+        }
+      ],
+      "Soups": [
+        {
+          "id": 23,
+          "name": "Miso Soup",
+          "description": "Traditional Japanese soup with tofu and seaweed",
+          "price": 3.99
+        },
+        {
+          "id": 24,
+          "name": "Ramen",
+          "description": "Rich pork broth with noodles, egg, and vegetables",
+          "price": 12.99
+        },
+        {
+          "id": 25,
+          "name": "Udon Soup",
+          "description": "Thick wheat noodles in savory broth",
+          "price": 10.99
+        }
+      ],
+      "Appetizers": [
+        {
+          "id": 26,
+          "name": "Edamame",
+          "description": "Steamed soybeans with sea salt",
+          "price": 4.99
+        },
+        {
+          "id": 27,
+          "name": "Gyoza",
+          "description": "Pan-fried dumplings with pork and vegetables",
+          "price": 6.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "Taco Fiesta",
+    "cuisine": "Mexican",
+    "rating": 4.4,
+    "deliveryTime": "15-25 min",
+    "deliveryFee": 2.49,
+    "image": "🌮",
+    "description": "Authentic Mexican tacos and burritos made with fresh ingredients and traditional recipes.",
+    "menu": {
+      "Tacos": [
+        {
+          "id": 28,
+          "name": "Chicken Tacos",
+          "description": "Grilled chicken, lettuce, tomato, and cilantro",
+          "price": 7.99
+        },
+        {
+          "id": 29,
+          "name": "Beef Tacos",
+          "description": "Seasoned ground beef, cheese, lettuce, and salsa",
+          "price": 8.99
+        },
+        {
+          "id": 30,
+          "name": "Fish Tacos",
+          "description": "Grilled fish, cabbage slaw, and lime crema",
+          "price": 9.99
+        },
+        {
+          "id": 31,
+          "name": "Carnitas Tacos",
+          "description": "Slow-cooked pork with onions and cilantro",
+          "price": 8.99
+        }
+      ],
+      "Burritos": [
+        {
+          "id": 32,
+          "name": "Bean Burrito",
+          "description": "Refried beans, rice, cheese, and salsa",
+          "price": 6.99
+        },
+        {
+          "id": 33,
+          "name": "Chicken Burrito",
+          "description": "Grilled chicken, rice, beans, and cheese",
+          "price": 8.99
+        },
+        {
+          "id": 34,
+          "name": "Steak Burrito",
+          "description": "Grilled steak, rice, beans, and guacamole",
+          "price": 10.99
+        }
+      ],
+      "Sides": [
+        {
+          "id": 35,
+          "name": "Mexican Rice",
+          "description": "Seasoned rice with tomatoes and onions",
+          "price": 3.99
+        },
+        {
+          "id": 36,
+          "name": "Refried Beans",
+          "description": "Creamy refried beans",
+          "price": 3.99
+        },
+        {
+          "id": 37,
+          "name": "Guacamole",
+          "description": "Fresh avocado dip with lime and cilantro",
+          "price": 4.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Healthy Bites",
+    "cuisine": "Healthy",
+    "rating": 4.6,
+    "deliveryTime": "20-30 min",
+    "deliveryFee": 2.99,
+    "image": "🥗",
+    "description": "Fresh salads, healthy bowls, and nutritious meals made with organic ingredients.",
+    "menu": {
+      "Salads": [
+        {
+          "id": 38,
+          "name": "Caesar Salad",
+          "description": "Romaine lettuce, parmesan cheese, croutons, and Caesar dressing",
+          "price": 9.99
+        },
+        {
+          "id": 39,
+          "name": "Greek Salad",
+          "description": "Tomatoes, cucumbers, olives, feta cheese, and olive oil",
+          "price": 10.99
+        },
+        {
+          "id": 40,
+          "name": "Quinoa Bowl",
+          "description": "Quinoa, roasted vegetables, chickpeas, and tahini dressing",
+          "price": 11.99
+        },
+        {
+          "id": 41,
+          "name": "Arugula Salad",
+          "description": "Arugula, cherry tomatoes, goat cheese, and balsamic vinaigrette",
+          "price": 9.99
+        }
+      ],
+      "Smoothies": [
+        {
+          "id": 42,
+          "name": "Green Smoothie",
+          "description": "Spinach, banana, apple, and coconut water",
+          "price": 6.99
+        },
+        {
+          "id": 43,
+          "name": "Berry Smoothie",
+          "description": "Mixed berries, yogurt, and honey",
+          "price": 7.99
+        },
+        {
+          "id": 44,
+          "name": "Protein Smoothie",
+          "description": "Banana, protein powder, almond milk, and peanut butter",
+          "price": 8.99
+        }
+      ],
+      "Bowls": [
+        {
+          "id": 45,
+          "name": "Acai Bowl",
+          "description": "Acai berries, granola, banana, and coconut flakes",
+          "price": 9.99
+        },
+        {
+          "id": 46,
+          "name": "Buddha Bowl",
+          "description": "Brown rice, roasted vegetables, hummus, and tahini",
+          "price": 10.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Dessert Dreams",
+    "cuisine": "Desserts",
+    "rating": 4.8,
+    "deliveryTime": "15-25 min",
+    "deliveryFee": 1.99,
+    "image": "🍰",
+    "description": "Sweet treats and desserts made fresh daily with premium ingredients.",
+    "menu": {
+      "Cakes": [
+        {
+          "id": 47,
+          "name": "Chocolate Cake",
+          "description": "Rich chocolate cake with chocolate ganache",
+          "price": 5.99
+        },
+        {
+          "id": 48,
+          "name": "Cheesecake",
+          "description": "New York style cheesecake with berry compote",
+          "price": 6.99
+        },
+        {
+          "id": 49,
+          "name": "Tiramisu",
+          "description": "Italian coffee dessert with mascarpone",
+          "price": 7.99
+        },
+        {
+          "id": 50,
+          "name": "Red Velvet Cake",
+          "description": "Classic red velvet with cream cheese frosting",
+          "price": 6.99
+        }
+      ],
+      "Ice Cream": [
+        {
+          "id": 51,
+          "name": "Vanilla Ice Cream",
+          "description": "Classic vanilla bean ice cream",
+          "price": 3.99
+        },
+        {
+          "id": 52,
+          "name": "Chocolate Ice Cream",
+          "description": "Rich chocolate ice cream",
+          "price": 3.99
+        },
+        {
+          "id": 53,
+          "name": "Strawberry Ice Cream",
+          "description": "Fresh strawberry ice cream",
+          "price": 3.99
+        },
+        {
+          "id": 54,
+          "name": "Cookies & Cream",
+          "description": "Vanilla ice cream with cookie pieces",
+          "price": 4.99
+        }
+      ],
+      "Cookies": [
+        {
+          "id": 55,
+          "name": "Chocolate Chip Cookies",
+          "description": "Soft and chewy chocolate chip cookies",
+          "price": 2.99
+        },
+        {
+          "id": 56,
+          "name": "Oatmeal Raisin Cookies",
+          "description": "Classic oatmeal raisin cookies",
+          "price": 2.99
+        },
+        {
+          "id": 57,
+          "name": "Sugar Cookies",
+          "description": "Decorated sugar cookies",
+          "price": 3.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "name": "Thai Garden",
+    "cuisine": "Thai",
+    "rating": 4.5,
+    "deliveryTime": "25-35 min",
+    "deliveryFee": 3.49,
+    "image": "🍜",
+    "description": "Authentic Thai cuisine with bold flavors and fresh ingredients.",
+    "menu": {
+      "Curries": [
+        {
+          "id": 58,
+          "name": "Green Curry",
+          "description": "Spicy green curry with chicken and vegetables",
+          "price": 12.99
+        },
+        {
+          "id": 59,
+          "name": "Red Curry",
+          "description": "Rich red curry with beef and bamboo shoots",
+          "price": 13.99
+        },
+        {
+          "id": 60,
+          "name": "Panang Curry",
+          "description": "Creamy panang curry with chicken and bell peppers",
+          "price": 12.99
+        }
+      ],
+      "Noodles": [
+        {
+          "id": 61,
+          "name": "Pad Thai",
+          "description": "Stir-fried rice noodles with shrimp and vegetables",
+          "price": 11.99
+        },
+        {
+          "id": 62,
+          "name": "Pad See Ew",
+          "description": "Wide rice noodles with chicken and Chinese broccoli",
+          "price": 10.99
+        },
+        {
+          "id": 63,
+          "name": "Drunken Noodles",
+          "description": "Spicy stir-fried noodles with basil and vegetables",
+          "price": 11.99
+        }
+      ],
+      "Appetizers": [
+        {
+          "id": 64,
+          "name": "Spring Rolls",
+          "description": "Fresh vegetable spring rolls with peanut sauce",
+          "price": 6.99
+        },
+        {
+          "id": 65,
+          "name": "Tom Yum Soup",
+          "description": "Spicy and sour soup with shrimp and mushrooms",
+          "price": 8.99
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "name": "Coffee Corner",
+    "cuisine": "Coffee",
+    "rating": 4.2,
+    "deliveryTime": "10-20 min",
+    "deliveryFee": 1.49,
+    "image": "☕",
+    "description": "Premium coffee and light bites in a cozy atmosphere.",
+    "menu": {
+      "Coffee": [
+        {
+          "id": 66,
+          "name": "Espresso",
+          "description": "Rich and bold espresso shot",
+          "price": 2.99
+        },
+        {
+          "id": 67,
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk and foam",
+          "price": 3.99
+        },
+        {
+          "id": 68,
+          "name": "Latte",
+          "description": "Espresso with steamed milk",
+          "price": 4.99
+        },
+        {
+          "id": 69,
+          "name": "Americano",
+          "description": "Espresso with hot water",
+          "price": 3.49
+        }
+      ],
+      "Pastries": [
+        {
+          "id": 70,
+          "name": "Croissant",
+          "description": "Buttery French croissant",
+          "price": 3.99
+        },
+        {
+          "id": 71,
+          "name": "Muffin",
+          "description": "Fresh baked muffin in various flavors",
+          "price": 2.99
+        },
+        {
+          "id": 72,
+          "name": "Bagel",
+          "description": "Fresh bagel with cream cheese",
+          "price": 3.49
+        }
+      ],
+      "Sandwiches": [
+        {
+          "id": 73,
+          "name": "Turkey Sandwich",
+          "description": "Sliced turkey with lettuce, tomato, and mayo",
+          "price": 7.99
+        },
+        {
+          "id": 74,
+          "name": "Ham & Cheese",
+          "description": "Ham and Swiss cheese on artisan bread",
+          "price": 7.99
+        }
+      ]
+    }
+  }
+]
